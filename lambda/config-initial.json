@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "lux_threshold": 300,
+  "light_brightness": 60,
+  "check_interval_seconds": 60,
+  "hysteresis": 50
+}

@@ -1,0 +1,6 @@
+{
+  "name": "autodimsensor-lights-lambda",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Receives brightness commands from autodimsensor backend and triggers Google Home routine webhooks"
+}
